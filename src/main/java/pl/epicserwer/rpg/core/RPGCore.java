@@ -18,7 +18,7 @@ public class RPGCore {
                 3306,
                 new Name("rpg_test_db"),
                 new Name("test_user"),
-                "test_pass"
+                "test_passa"
         )).create();
         try {
             databaseConnection.getConnection();
